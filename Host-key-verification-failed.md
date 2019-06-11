@@ -5,7 +5,7 @@
 @ WARNING: POSSIBLE DNS SPOOFING DETECTED! @
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 The ECDSA host key for xanadu-submit-ext.cam.uchc.edu has changed,
-and the key for the corresponding IP address 155.37.255.108
+and the key for the corresponding IP address 
 is unknown. This could either mean that
 DNS SPOOFING is happening or the IP address for the host
 and its host key have changed at the same time.
@@ -16,10 +16,10 @@ IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
 Someone could be eavesdropping on you right now (man-in-the-middle attack)!
 It is also possible that a host key has just been changed.
 The fingerprint for the ECDSA key sent by the remote host is
-SHA256:EBzI6GTNvKLyr3H2gmKqCIAVOfWWh79MIpdsi8k1dx0.
+.
 Please contact your system administrator.
-Add correct host key in /Users/kirstengrond/.ssh/known_hosts to get rid of this message.
-Offending ECDSA key in /Users/kirstengrond/.ssh/known_hosts:8
+Add correct host key in /Users/USER_NAME/.ssh/known_hosts to get rid of this message.
+Offending ECDSA key in /Users/USER_NAME/.ssh/known_hosts:8
 ECDSA host key for xanadu-submit-ext.cam.uchc.edu has changed and you have requested strict checking.   
 ```    
     
