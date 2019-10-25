@@ -1,5 +1,5 @@
 **Issue:**   
-**Why do I get kicked off the cluster after only 10 minutes of being idle?**
+**Why do I get kicked off the cluster after only 10 minutes of being idle?**   
 **How can I keep my terminal active for longer period of time?**   
 
 Once you log into the cluster using a terminal your session will be active for a time period. Once you do not type anything or for been idle, the cluster will, shut you out. Then you may have to re-type your credentials again to login and have to go back to the working directory to start again.  
