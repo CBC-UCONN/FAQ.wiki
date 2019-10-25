@@ -1,4 +1,4 @@
-**Issue:**
+**Issue:**   
 **Why do I get kicked off the cluster after only 10 minutes of being idle?**
 **How can I keep my terminal active for longer period of time?**   
 
