@@ -26,12 +26,12 @@ BiocManager::install("DESeq2")
 
 which gave me non-zero erro on nlme and hmisc packages.   
 
-4.  Then Downloaded the binary of `nlme_3.1-145.tgz` for MacOS from rcyan (https://cran.r-project.org/web/packages/nlme/index.html), and installed it using:  
+4.  Then Downloaded the binary of `nlme_3.1-145.tgz` for MacOS from CRAN (https://cran.r-project.org/web/packages/nlme/index.html), and installed it using:  
 ```
 install.packages('/Users/Downloads/nlme_3.1-145.tgz', repos = NULL, type = "source" )
 ```  
 
-5.  Then downloaded binary ` Hmisc_4.3-1.tgz` from RCyan (https://cran.r-project.org/web/packages/Hmisc/index.html) then installed it using:   
+5.  Then downloaded binary ` Hmisc_4.3-1.tgz` from CRAN (https://cran.r-project.org/web/packages/Hmisc/index.html) then installed it using:   
 ```
 install.packages('/Users/Downloads/Hmisc_4.3-1.tgz', repos = NULL, type = "source" )
 ```  
