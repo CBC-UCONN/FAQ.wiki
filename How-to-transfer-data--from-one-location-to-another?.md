@@ -25,7 +25,7 @@ DESTINATION=/archive/projects/EBP/Trex_project/novaseq_Trex_july2021
 rsync -a $SOURCE $DESTINATION
 ```
 
-Note that we donot have to create `novaseq_Trex_july2021` directory at the destination location `/archive/projects/EBP/Trex_project/`. `rsync` will do it for us and will transfer the data.
+Note that we donot have to create `novaseq_Trex_july2021` directory at the destination location `/archive/projects/EBP/Trex_project/`.  `rsync` will do it for us and will start transfer of the data.
 
 3. Step 3 : Submit the script for execution
 ```
