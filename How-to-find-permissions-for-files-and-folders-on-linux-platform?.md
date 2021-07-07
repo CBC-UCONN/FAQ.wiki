@@ -73,9 +73,11 @@ chmod -R UGO DirName
 `U`, `G`, and `O` represent the permissions of the User, Group, and others respectively in numeric form (See table2).
 #### example
 lets say we would like to change permissions of file3 to set the following permissions
-User : Read, Write and Execute : 7 (from table2)
-Group : Read and Execute : 5 (from table2)
-Others : Read only : 4 (from Table2)
+> User : Read, Write and Execute : 7 (from table2)
+
+> Group : Read and Execute : 5 (from table2)
+
+> Others : Read only : 4 (from Table2)
 
 we will execute the `chmod` command as
 ```
