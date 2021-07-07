@@ -67,4 +67,4 @@ To close the visualization hit `q`.
 If there are no errors in the file then the transfer is successful.
 
 #### NOTE 3:
-If `Permission denied` is part of the error message.  This indicates that you do not have the required permissions to either the `SOURCE` or `DESTINATION` directory. Contact the owners of the directory to sort the issue.
+If `Permission denied` is part of the error message.  This indicates that you do not have the required permissions to either the `SOURCE` or `DESTINATION` directory. Contact the owners of the directory to sort the issue. Not sure, how to find and interpret permissions, read this [document](https://github.com/CBC-UCONN/FAQ/wiki/How-to-find-permissions-for-files-and-folders-on-linux-platform%3F) on the topic.
