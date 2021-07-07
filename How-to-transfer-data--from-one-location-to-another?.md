@@ -2,7 +2,9 @@ On a cluster, there will be often a need of transferring large datasets from one
 
 Let's assume that there is a folder (with files or subfolders inside it) `novaseq_Trex_july2021` at location `/labs/CBC/CGI_data/` and we would like to copy the folder to another location `/archive/projects/EBP/Trex_project`.  We will use `rsync` to achieve syncing of the data between two different locations.  Lets compose a script`transfer.sh` using `nano`to achieve this
 1. Step 1: Create and open `transfer.sh` file with `nano`
-``` nano transfer.sh ``
+``` 
+nano transfer.sh 
+```
 2. Step 2 : Add the code below to the script and change `SOURCE` and `DESTINATION` with paths of your source file/folder and destination folder respectively. Use cursor keys to move between the lines.
 
 ```
