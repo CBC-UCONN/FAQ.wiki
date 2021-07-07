@@ -24,7 +24,8 @@ DESTINATION=/archive/projects/EBP/Trex_project/novaseq_Trex_july2021
 
 rsync -a $SOURCE $DESTINATION
 ```
-Once the script is composed hit `CTRL + X` together to exit, answer `Y` to _Save modified buffer (ANSWERING "No" WILL DESTROY CHANGES) ?_ question and finally hit `ENTER` for _File Name to Write: transfer.sh_ .  Your script is ready.
+Once the script is composed hit `CTRL + X` together to exit, answer `Y` to _Save modified buffer (ANSWERING "No" WILL DESTROY CHANGES) ?_ question and finally hit `ENTER` for _File Name to Write: transfer.sh_ .  
+Your script is now ready.
 
 Note that we donot have to create `novaseq_Trex_july2021` directory at the destination location `/archive/projects/EBP/Trex_project/`.  `rsync` will do it for us and will start the transfer of the data.
 
