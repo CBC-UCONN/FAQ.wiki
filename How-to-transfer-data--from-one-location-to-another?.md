@@ -38,7 +38,7 @@ Submitted batch job 3158236
 ``` 
 `3158236` is the jobid number and it is different and unique for each submitted job. You will get a unique number for your submitted job.
 
-4. Step 4: You will also recieve email notifications when your Job will Start and End.  You can also monitor the status of your job by using the command below
+4. Step 4: You will receive email notifications when your Job Starts and Ends.  You can also monitor the status of your job by using the command below
 ```
 squeue -j 3158236
 ```
