@@ -82,7 +82,7 @@ or
 
 Run `conda deactivate` to close the environment.
 
-**Now any time you need to use R load the environment**
+**Now any time you want to use R load the environment (shown above `conda activate R411`)**
 
 
 
