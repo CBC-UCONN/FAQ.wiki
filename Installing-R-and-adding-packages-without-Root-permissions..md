@@ -51,7 +51,7 @@ This will install the package from appropriate channel in appropriate environmen
 
 This is the only line you have to execute in an interactive session for a package to be added to the environment. 
 
-### Installation of R
+## Step2: Installation of R
 
 In order to install R, we will be first creating an environment for R so that it is isolated from other environments but this is optional.
 1. Create an environment for R and lets name the environment as `R411` (Installing R version 4.1.1).
@@ -84,7 +84,7 @@ Run `conda deactivate` to close the environment.
 
 **Now any time you want to use `R` load the environment  `conda activate R411` run your analysis and when done close the environment with `conda deactivate`**
 
-## R-package installation
+## Step3: R-package installation
 
 R-package installation can be done as usual.  
 1. First we invoke R after loading the R environment 
@@ -113,7 +113,70 @@ install_github("hadley/dplyr")
 
 ```
 
-#
+3. Use `conda` for package installation 
+
+As an example, I will be installing `Diffbind` using `conda`.  For this installation we only have to load `R411 environment` as `conda activate R411`, that's it, no need to invoke R. 
+Now, lets search for the channel that will be required for conda installation of Diffbind.  As before do a google search `conda diffbind` and pick up the appropriate link as shown in the image below.
+
+![DiffBind Channel](https://github.com/CBC-UCONN/FAQ/blob/master/img/CondaEnvImg4.png)
+
+Open the link and use the channel info
+![DiffBind Channel](https://github.com/CBC-UCONN/FAQ/blob/master/img/CondaEnvImg5.png)
+
+now simply run
+
+`conda install -c bioconda bioconductor-diffbind`
+
+This will install `diffbind` for R411 environment.
+
+## Missing Libraries
+
+Sometimes the installation of R may complain of a missing library, as example a user on our system while installing diffbind came across the following error.
+```
+-------------------------- [ERROR MESSAGE] ---------------------------
+<stdin>:1:26: fatal error: librsvg/rsvg.h: No such file or directory
+compilation terminated.
+
+Package librsvg-2.0 was not found in the pkg-config search path.
+Perhaps you should add the directory containing `librsvg-2.0.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'librsvg-2.0' found
+Using PKG_CFLAGS=
+Using PKG_LIBS=-lrsvg
+.
+.
+.
+```
+
+It appears that `librsvg-2.0` is missing.  In such case go back to your browser and search
+```conda librsvg-2.0```
+![librsvg](https://github.com/CBC-UCONN/FAQ/blob/master/img/CondaEnvImg6.png)
+
+**Go to the link and pick up the channel and install the missing package as instructed**
+![lisrvg Channel](https://github.com/CBC-UCONN/FAQ/blob/master/img/CondaEnvImg7.png)
+
+and execute the command
+
+```
+conda install -n R411 -c conda-forge librsvg
+```
+This will install the missing package.  Sometimes there will be more dependencies that may be missing, follow the same instruction for each of them.
+
+Now we can try again to install diffbind.
+
+## Step4: Running R
+
+load conda environment
+
+```conda activate R411```
+
+Invoke `R`
+
+```R```
+
+BINGO!!!  You are ready to go !!!!
+
+
 
 
 
