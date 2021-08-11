@@ -28,7 +28,9 @@ Use the command to down load the link
 `sh Miniconda3-latest-Linux-x86_64.sh`
 
 Agree to license, location and for running `conda init`
+
 3.	Execute command  `conda` at terminal and if it display conda help file you have installed miniconda properly.
+
 4.	Now we would like to create an environment which will have appropriate version of python and required python packages in it.  Let say we want to create an environment named python3 (any name can be given) with python-3.8. Execute the command
 
 `conda create -n python3 python=3.8`
