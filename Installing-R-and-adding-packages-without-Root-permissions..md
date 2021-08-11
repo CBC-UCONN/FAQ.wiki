@@ -72,7 +72,7 @@ Similarly, older version of R can also be installed by specifying the version in
 
 `conda deactivate`
 
-`conda activate R411`
+`conda activate R411`. **Load the environment**
 
 `which R`.    # This should display the path to R as `some/path/R411/bin/R`
 
@@ -81,6 +81,8 @@ or
 `R`.    # Here the loaded R should be `R version 4.1.1 `
 
 Run `conda deactivate` to close the environment.
+
+**Now any time you need to use R load the environment**
 
 
 
