@@ -55,17 +55,21 @@ This is the only line you have to execute in an interactive session for a packag
 
 In order to install R, we will be first creating an environment for R so that it is isolated from other environments but this is optional.
 1. Create an environment for R and lets name the environment as `R411` (Installing R version 4.1.1).
+
 `conda create -n R411`
 
 and now switch to the new environment with code
+
 `conda activate R411`
 
 2. In this environment we will be installing `4.1.1` version of `R`
+
 `conda install -c conda-forge r=4.1.1`
 
 Similarly, older version of R can also be installed by specifying the version in the above command.
 
 3. Now lets check if installation is successful
+
 `conda deactivate`
 
 `conda activate R411`
