@@ -6,14 +6,49 @@ R programming language is preferred by many for data analytics and statistical c
 3) Github
 
 Many a time the installation of some packages requires root or administrator privileges and that may not be available on cluster systems. We put an outline below to explain how to install R and the packages without the root/administrator permissions using [miniconda](https://docs.conda.io/en/latest/miniconda.html). The tutorial is explained in four steps
-1) Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an R environment
+1) Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an environment
 2) Installation of R
 3) R-package installation
 4) Running R
 
 Lets get started
 
-#### Step1: Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an R environment
+#### Step1: Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an environment
+Start interactive session
+`srun –-pty -p general -q general –mem=5G bash`
+
+1.	Download miniconda for appropriate python version from  https://docs.conda.io/en/latest/miniconda.html . Select the appropriate version and right-click and select “Copy Link Address”.
+
+ 
+
+Use the command to down load the link
+`wget <paste the copied link here>`
+
+2.	Execute the downloaded script as
+`sh Miniconda3-latest-Linux-x86_64.sh`
+
+Agree to license, location and for running `conda init`
+3.	Execute command  `conda` at terminal and if it display conda help file you have installed miniconda properly.
+4.	Now we would like to create an environment which will have appropriate version of python and required python packages in it.  Let say we want to create an environment named python3 (any name can be given) with python-3.8. Execute the command
+
+`conda create -n python3 python=3.8`
+		
+5.	Once environment is created you can install packages you require e.g `ipython`.  Google “ipython conda installation” and among different option suggested select one which is from anaconda website as shown below
+ 
+ 
+
+6.	Once on anaconda website find the channel (-c) and installation instructions as shown below
+ 
+
+7.	Install the package with command and specifying the environment name.
+
+`conda install -n python3 -c anaconda ipython`
+
+This will install the package from appropriate channel in appropriate environment.  In future if you would like to add another package for the same environment, simply find the channel and installation instruction from anaconda website (as we did for ipython) and run the installation command as
+
+`conda install -n python3 -c <channel> <PackageName>`
+
+This is the only line you have to execute in interactive session for package to add to environment. 
 
 
 
