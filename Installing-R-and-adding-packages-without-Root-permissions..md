@@ -148,7 +148,7 @@ Using PKG_LIBS=-lrsvg
 .
 ```
 
-It appears that `librsvg-2.0` is missing.  In such case go back to your browser and search
+It appears that `librsvg-2.0` is missing.  We now look for an option to install the missing package using conda so, we go back to our browser and search
 ```conda librsvg-2.0```
 ![librsvg](https://github.com/CBC-UCONN/FAQ/blob/master/img/CondaEnvImg6.png)
 
