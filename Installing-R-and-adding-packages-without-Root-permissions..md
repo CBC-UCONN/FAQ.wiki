@@ -162,7 +162,7 @@ conda install -n R411 -c conda-forge librsvg
 ```
 This will install the missing package.  Sometimes there will be more dependencies that may be missing, follow the same instruction for each of them.
 
-Now we can try again to install diffbind.
+Now we can try again to install diffbind using R package installation methods of step3.
 
 ## Step4: Running R
 
