@@ -18,7 +18,7 @@ Start interactive session
 `srun –-pty -p general -q general –mem=5G bash`
 
 1.	Download miniconda for appropriate python version from  https://docs.conda.io/en/latest/miniconda.html . Select the appropriate version and right-click and select “Copy Link Address”.
-
+![miniconda download](https://github.com/CBC-UCONN/FAQ/blob/master/img/CondaEnvImg1.png)
  
 
 Use the command to down load the link
