@@ -131,7 +131,7 @@ This will install `diffbind` for R411 environment.
 
 ## Missing Libraries
 
-Sometimes the installation of R may complain of a missing library, as example a user on our system while installing diffbind came across the following error.
+Sometimes the installation of a package in R may complain of a missing library, as example a user on our system while installing diffbind came across the following error.
 ```
 -------------------------- [ERROR MESSAGE] ---------------------------
 <stdin>:1:26: fatal error: librsvg/rsvg.h: No such file or directory
