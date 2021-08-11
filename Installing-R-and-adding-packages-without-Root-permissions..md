@@ -12,7 +12,7 @@ Many a time the installation of some packages requires root or administrator pri
 
 Lets get started
 
-### Step1: Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an environment
+## Step1: Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an environment
 Start interactive session
 `srun –-pty -p general -q general –mem=5G bash`
 
@@ -84,9 +84,36 @@ Run `conda deactivate` to close the environment.
 
 **Now any time you want to use `R` load the environment  `conda activate R411` run your analysis and when done close the environment with `conda deactivate`**
 
-### R-package installation
+## R-package installation
 
+R-package installation can be done as usual.  
+1. First we invoke R after loading the R environment 
 
+`conda activate R411`
+
+`R`
+
+2. Package installation inside R
+
+```
+# For CRAN packages
+install.packages("ggplot2").  # Install ggplot2 
+install.packages("devtools")  # Install devtools
+
+#For Bioconductor packges
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("DiffBind")
+
+#github packages (Using devtools)
+install_github("DeveloperName/PackageName") # SYNTAX
+library(devtools)                # If you do not have devtools, first install it
+install_github("hadley/dplyr")
+
+```
+
+#
 
 
 
