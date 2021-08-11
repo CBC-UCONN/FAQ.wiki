@@ -64,7 +64,7 @@ and now switch to the new environment with code
 
 2. In this environment we will be installing `4.1.1` version of `R`
 
-`conda install -c conda-forge r=4.1.1`
+`conda install  -n R411 -c conda-forge r=4.1.1`
 
 Similarly, older version of R can also be installed by specifying the version in the above command.
 
@@ -125,7 +125,7 @@ Open the link and use the channel info
 
 now simply run
 
-`conda install -c bioconda bioconductor-diffbind`
+`conda install  -n R411 -c bioconda bioconductor-diffbind`
 
 This will install `diffbind` for R411 environment.
 
