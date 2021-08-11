@@ -6,6 +6,7 @@ Welcome to the FAQ wiki!
 4. [How to fix the namespace error for Mac users](https://github.com/CBC-UCONN/FAQ/wiki/How-to-fix-namespace-error-for-mac-users)
 5. [How to transfer data from one location to another?](https://github.com/CBC-UCONN/FAQ/wiki/How-to-transfer-data--from-one-location-to-another%3F)
 6. [How to find permissions for files and folders on linux platform and change them?](https://github.com/CBC-UCONN/FAQ/wiki/How-to-find-permissions-for-files-and-folders-on-linux-platform%3F)   
+7. [Installing R and adding packages without Root permissions.]()
 
  
 
