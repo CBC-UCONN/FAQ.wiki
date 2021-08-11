@@ -34,11 +34,11 @@ Agree to license, location and for running `conda init`
 `conda create -n python3 python=3.8`
 		
 5.	Once environment is created you can install packages you require e.g `ipython`.  Google “ipython conda installation” and among different option suggested select one which is from anaconda website as shown below
+![package search](https://github.com/CBC-UCONN/FAQ/blob/master/img/CondaEnvImg2.png)
  
  
-
 6.	Once on anaconda website find the channel (-c) and installation instructions as shown below
- 
+ ![channel selection](https://github.com/CBC-UCONN/FAQ/blob/master/img/CondaEnvImg3.png)
 
 7.	Install the package with command and specifying the environment name.
 
