@@ -5,8 +5,15 @@ R programming language is preferred by many for data analytics and statistical c
 2) Bioconductor
 3) Github
 
-Many a time the installation of some packages requires root or administrator privileges and that may not be available on cluster systems. We put an outline below to explain how to install R and the packages without the root/administrator permissions using [miniconda](https://docs.conda.io/en/latest/miniconda.html). The tutorial is explained in 3 stages
-1) Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an environment
+Many a time the installation of some packages requires root or administrator privileges and that may not be available on cluster systems. We put an outline below to explain how to install R and the packages without the root/administrator permissions using [miniconda](https://docs.conda.io/en/latest/miniconda.html). The tutorial is explained in four steps
+1) Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an R environment
 2) Installation of R
 3) R-package installation
+4) Running R
+
+Lets get started
+
+#### Step1: Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an R environment
+
+
 
