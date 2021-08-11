@@ -1,4 +1,3 @@
-### R Installation
 
 R programming language is preferred by many for data analytics and statistical computing. There are packages available to do various kinds of bioinformatics and statistical analysis, which avoid a user to develop scripts and analysis methods from scratch. These packages are available from 3 different sources
 1) CRAN webpage 
@@ -13,7 +12,7 @@ Many a time the installation of some packages requires root or administrator pri
 
 Lets get started
 
-#### Step1: Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an environment
+### Step1: Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an environment
 Start interactive session
 `srun –-pty -p general -q general –mem=5G bash`
 
@@ -50,7 +49,36 @@ This will install the package from appropriate channel in appropriate environmen
 
 `conda install -n python3 -c <channel> <PackageName>`
 
-This is the only line you have to execute in interactive session for package to add to environment. 
+This is the only line you have to execute in an interactive session for a package to be added to the environment. 
+
+### Installation of R
+
+In order to install R, we will be first creating an environment for R so that it is isolated from other environments but this is optional.
+1. Create an environment for R and lets name the environment as `R411` (Installing R version 4.1.1).
+`conda create -n R411`
+
+and now switch to the new environment with code
+`conda activate R411`
+
+2. In this environment we will be installing `4.1.1` version of `R`
+`conda install -c conda-forge r=4.1.1`
+
+Similarly, older version of R can also be installed by specifying the version in the above command.
+
+3. Now lets check if installation is successful
+`conda deactivate`
+
+`conda activate R411`
+
+`which R`.    # This should display the path to R as `some/path/R411/bin/R`
+
+or
+
+`R`.    # Here the loaded R should be `R version 4.1.1 `
+
+Run `conda deactivate` to close the environment.
+
+
 
 
 
