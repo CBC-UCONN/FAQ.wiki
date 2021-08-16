@@ -201,7 +201,7 @@ conda deactivate
 
 ```
 
-The main differences between **`R CMD BATCH`** and **`Rscript`** are listed below [source]  (https://thecoatlessprofessor.com/programming/r/working-with-r-on-a-cluster/)
+*The main differences between **`R CMD BATCH`** and **`Rscript`** are listed below [source]  (https://thecoatlessprofessor.com/programming/r/working-with-r-on-a-cluster/)
 
 The difference between the two can be stated succiently as:
 
@@ -219,7 +219,7 @@ The difference between the two can be stated succiently as:
 * Requires authorization before being able to be run (chmod +x script.r)
 * Output from print() and cat() are directly sent to STDOUT.
 * No additional file is made.
-* Able to issue one line comments (e.g. Rscript -e "print('hi!')")
+* Able to issue one line comments (e.g. Rscript -e "print('hi!')")*
 
 BINGO!!!  You are ready to go !!!!
 
