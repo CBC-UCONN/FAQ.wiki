@@ -199,9 +199,6 @@ R CMD BATCH myscript.R
 
 conda deactivate
 
-
-
-
 ```
 
 The main differences between **`R CMD BATCH`** and **`Rscript`** are listed below [source]  (https://thecoatlessprofessor.com/programming/r/working-with-r-on-a-cluster/)
