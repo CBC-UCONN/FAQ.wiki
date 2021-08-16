@@ -174,6 +174,56 @@ Invoke `R`
 
 ```R```
 
+If you are looking to run a `R` script called `myscript.R` on the cluster, below is a template for Xanadu cluster to achieve it, 
+```
+#!/bin/bash
+#SBATCH --job-name=JOBNAME
+#SBATCH -n 1
+#SBATCH -N 1
+#SBATCH -c 1
+#SBATCH --mem=10G
+#SBATCH --partition=general
+#SBATCH --qos=general
+#SBATCH --mail-type=ALL
+#SBATCH --mail-user=first.last@uconn.edu
+#SBATCH -o %x_%j.out
+#SBATCH -e %x_%j.err
+
+source ~/.bashrc
+conda activate R411
+
+R CMD BATCH myscript.R
+
+# or other option is 
+# Rscript myscript.R
+
+conda deactivate
+
+
+
+
+```
+
+The main differences between **`R CMD BATCH`** and **`Rscript`** are listed below [source]  (https://thecoatlessprofessor.com/programming/r/working-with-r-on-a-cluster/)
+
+The difference between the two can be stated succiently as:
+
+**`R CMD BATCH`**
+
+* Requires an input file (e.g. helloworld.R)
+* Saves to an output file (e.g. Run script helloworld.R get helloworld.r.Rout)
+* By default, echoes both input and output statement inline (e.g. as if you were actually typing them into console).
+* Is not able to write output to stdout.
+
+**`Rscript`**
+
+* Similar to bash scripts
+* Requires the use of a shebang (#!/usr/bin/Rscript)
+* Requires authorization before being able to be run (chmod +x script.r)
+* Output from print() and cat() are directly sent to STDOUT.
+* No additional file is made.
+* Able to issue one line comments (e.g. Rscript -e "print('hi!')")
+
 BINGO!!!  You are ready to go !!!!
 
 
