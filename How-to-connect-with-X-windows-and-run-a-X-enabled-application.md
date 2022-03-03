@@ -1,6 +1,6 @@
 This tutorial shows how to connect the Xanadu cluster and run a X enabled application using Mac computer.
 
-### Step 1
+### Step 1.
 From a Mac you need to use a program called Xquartz. It is not installed by default, but it's free   
 [https://www.xquartz.org/](https://www.xquartz.org/)
 
@@ -24,7 +24,7 @@ This will be different than on your local system, but as long as it is not blank
 xterm. 
 
 
-### Step3. 
+### Step 3. 
 However, please do not run compute jobs on the submit nodes. The above simply verifies that you have successfully forwarded your Xwindows connection. To actually run an interactive job, you'll need to use the srun command with the --x11 flag:  
 ```
 srun --x11 --partition=general --qos=general --mem=2G --pty bash
