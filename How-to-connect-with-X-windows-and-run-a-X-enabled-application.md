@@ -1,0 +1,1 @@
+This tutorial shows how to connect the Xanadu cluster and run a X enabled application using Mac computer
