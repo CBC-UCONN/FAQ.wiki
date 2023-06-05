@@ -158,7 +158,7 @@ singularity exec \
 
 >       #SBATCH -c 1   Donot increase the cpu requirement unless you will be running parallel process
 >       #SBATCH --mem=20G Increase or decrease this value as per need, please donot oversubscribe. 
->       #SBATCH -t 1-00:00:00   This will run the Jupyternote book for a day. 
+>       #SBATCH -t 1-00:00:00   This will run the Rstudio session book for a day. 
 
 - STEP4 : Execute the above script by submitting it.
 
