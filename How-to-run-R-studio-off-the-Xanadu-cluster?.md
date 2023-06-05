@@ -200,6 +200,8 @@ copy the `ssh -N -f -L 15072:xanadu-40:46016 vsingh@xanadu-submit-int.cam.uchc.e
 
 copy `http://localhost:15072` from `rstudio-server.err`.  Now open a browser on your local machine and paste this address and hist enter.  If successfull it will R-studio running off the cluster.
 
+** Install packages required for analysis through the Rstudio and you are ready to go**
+
 **CLOSING SESSION** 
 
 - STEP1:  **Save** the scripts etc. 
