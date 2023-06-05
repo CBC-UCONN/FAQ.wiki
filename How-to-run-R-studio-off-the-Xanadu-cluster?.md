@@ -17,7 +17,7 @@ Acknowledgement: I thank Partik Mehta for sharing his insight in getting this wo
 <br>
 <br/>
 
-- STEP1 : Create a directory `RStudioInstances` and  `Library.Packages` as subdirectory.
+- STEP1 : Create a directory `RStudioInstances` and  `Library.Packages` and `.lablocal/rstudio_gpu_pythonpackages` as subdirectories.
 
         mkdir -p  RStudioInstances/{Library.Packages,.lablocal/rstudio_gpu_pythonpackages}
 - STEP2 : Execute the `cp` command in the directory
