@@ -12,7 +12,10 @@ Acknowledgement: I thank Partik Mehta for sharing his insight in getting this wo
 <br/>
 
 > NOTE1 : Use xanadu-submit-int to connect to cluster. The instructions won't work on xanadu-submit-ext.
+
 > NOTE2 : Have your UCHC VPN connected. This is pulsesecure VPN, not Cisco.
+<br>
+<br/>
 
 - STEP1 : Create a directory `RStudioInstances` and  `Library.Packages` as subdirectory.
 
