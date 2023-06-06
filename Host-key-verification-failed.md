@@ -36,6 +36,8 @@ Using your own laptop/PC, open a terminal and please try the following commands.
 
 3.  Open the file labelled known_hosts using a editor, and remove keys(long string of number and character) for `xanadu-submit-int` and `xanadu-submit-ext`    
 
-4.  Now login again xanadu-submit-ext or xanadu-submit-int and it will ask you to add to list of known hosts, say 'yes'   
+4.  Now login again xanadu-submit-ext or xanadu-submit-int and it will ask you to add to list of known hosts, say 'yes' .
+
+5. Now that the cluster submit node is added to the list of your known hosts, It will let you connect without issues.
 
 
