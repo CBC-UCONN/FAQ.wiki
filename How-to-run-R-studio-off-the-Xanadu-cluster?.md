@@ -1,17 +1,17 @@
 ### Running R Studio using Xanadu Cluster Resources
 
-Acknowledgement: I thank Partik Mehta for sharing his insight in getting this working.
+Acknowledgment: Many thanks to Partik Mehta for sharing his insight into getting this working.
 
 **Before Starting**
 
->*`If you are a single user and would be the only one who would be using this setup then carry out the instructions in your home directory. If you would like this installation to be shared with your lab members do it in your lab directory on cluster.`*
+>*`If you are a single user and would be the only one using this setup then carry out the instructions in your home directory. If you would like this installation to be shared with your lab members, do it in your lab directory on cluster.`*
 
->*`This will run R version 4.3.0 and that cannot be changed as it is running from a singularity container.`*
+>*`This will run R version 4.3.0, and that cannot be changed as it is running from a singularity container.`*
 
 <br>
 <br/>
 
-> NOTE1 : Use xanadu-submit-int to connect to cluster. The instructions won't work on xanadu-submit-ext.
+> NOTE1 : Use xanadu-submit-int to connect to the cluster. The instructions won't work on xanadu-submit-ext.
 
 > NOTE2 : Have your UCHC VPN connected. This is pulsesecure VPN, not Cisco.
 <br>
@@ -20,11 +20,11 @@ Acknowledgement: I thank Partik Mehta for sharing his insight in getting this wo
 - STEP1 : Create a directory `RStudioInstances` and  `Library.Packages` and `.lablocal/rstudio_gpu_pythonpackages` as subdirectories.
 
         mkdir -p  RStudioInstances/{Library.Packages,.lablocal/rstudio_gpu_pythonpackages}
-- STEP2 : Execute the `cp` command in the directory
+- STEP2 : Execute the `cp` command to copy the singularity container and GPU drivers.
 
         cp -a /core/cbc/CommonResources/* RStudioInstances/
 
-- STEP3 : Get the aboslute path to `RStudioInstances` and copy it and replace  `Absolute/path/to/RStudioInstances` in the script below.
+- STEP3 : Execute the command below to get the aboslute path to `RStudioInstances` and copy it and replace  `Absolute/path/to/RStudioInstances` in the script below.
 
         readlink -f RStudioInstances
 
@@ -53,7 +53,7 @@ module list
 module unload squashfs/4.3
 module list
 
-# ........ CHANGE HERE  .............From step 3
+# ........ CHANGE HERE  .............From step 3 above
 
 Path2RStudioInstances=Absolute/path/to/RStudioInstances
 
@@ -162,9 +162,9 @@ singularity exec \
 <br>
 <br/>
 
->       #SBATCH -c 1   Donot increase the cpu requirement unless you will be running parallel process
->       #SBATCH --mem=20G Increase or decrease this value as per need, please donot oversubscribe. 
->       #SBATCH -t 1-00:00:00   This will run the Rstudio session book for a day. 
+>       #SBATCH -c 1   Do not increase the CPU requirement unless you will be running parallel processes.
+>       #SBATCH --mem=20G Increase or decrease this value as per need; please do not oversubscribe. 
+>       #SBATCH -t 1-00:00:00   This will run the Rstudio session for a day. 
 
 - STEP4 : Execute the above script by submitting it.
 
@@ -174,7 +174,7 @@ singularity exec \
 
  
 
-Now monitor the job with `squeue` and wait till the job starts running i.e, `STATUS` changes to `R`. After that open the `rstudio-server.err` file created in the directory.  You will see the following message
+Now monitor the job with `squeue` and wait till the job starts running i.e, `STATUS` changes to `R`. After that, open the `rstudio-server.err` file created in the directory.  You will see the following message.
 
 ```
 Currently Loaded Modulefiles:
@@ -200,13 +200,13 @@ GID: readonly variable
 UID: readonly variable
 ```
 
-**NOTE: The port number are randomly generated and hence it may not be same as shown here.  Thats fine but keep a note of it.**
+**NOTE: The port numbers are randomly generated and hence may not be the same as shown here.  That's fine, make a note of it.**
 
-copy the `ssh -N -f -L 15072:xanadu-40:46016 vsingh@xanadu-submit-int.cam.uchc.edu` line from the file and open another terminal on your local machine [ **Donot connect to cluster** ]and paste the copied command and hit ENTER. Provide password if requested/asked.
+Copy the `ssh -N -f -L 15072:xanadu-40:46016 vsingh@xanadu-submit-int.cam.uchc.edu` line from the file and open another terminal on your local machine [ **Do not connect to cluster** ]and paste the copied command and hit ENTER. Provide a password if requested/asked.
 
-copy `http://localhost:15072` from `rstudio-server.err`.  Now open a browser on your local machine and paste this address and hist enter.  If successfull it will R-studio running off the cluster.
+Copy `http://localhost:15072` from `rstudio-server.err`.  Now open a browser on your local machine and paste this address and hit enter.  If successful, it will R-studio running off the cluster.
 
-** Install packages required for analysis through the Rstudio and you are ready to go**
+** Install packages required for analysis through the Rstudio, and you are ready to go**
 
 **CLOSING SESSION** 
 
@@ -216,7 +216,7 @@ copy `http://localhost:15072` from `rstudio-server.err`.  Now open a browser on 
 
     ``` lsof -i tcp:8889 ``` 
    
-   this will list process IDs (PID).  Kill process 
+   This will list process IDs (PID).  Kill process 
    
    `kill -9 <PID>`
 
@@ -225,6 +225,6 @@ copy `http://localhost:15072` from `rstudio-server.err`.  Now open a browser on 
         scancel <JOBID> 
 
 -----
-Please be considrate and donot spin multiple sessions.
+Please be considerate and do not spin multiple sessions.
 
 -----
