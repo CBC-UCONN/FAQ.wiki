@@ -8,6 +8,8 @@ Welcome to the FAQ wiki!
 6. [How to find permissions for files and folders on linux platform and change them?](https://github.com/CBC-UCONN/FAQ/wiki/How-to-find-permissions-for-files-and-folders-on-linux-platform%3F)   
 7. [Installing R and adding packages without Root permissions.](https://github.com/CBC-UCONN/FAQ/wiki/Installing-R-and-adding-packages-without-Root-permissions.)
 8. [How to connect with X-windows and run X-enabled application : for Mac users](https://github.com/CBC-UCONN/FAQ/wiki/How-to-connect-with-X-windows-and-run-a-X-enabled-application)
+9. [How to Run Jupyter notebook off Xanadu cluster?](https://github.com/CBC-UCONN/FAQ/wiki/How-to-Run-Jupyter-notebook-off-Xanadu-cluster%3F)
+10. [How to run R studio off the Xanadu cluster?](https://github.com/CBC-UCONN/FAQ/wiki/How-to-run-R-studio-off-the-Xanadu-cluster%3F)
 
  
 
