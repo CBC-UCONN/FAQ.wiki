@@ -36,7 +36,7 @@ Agree to license, location and for running `conda init`
 `conda create -n python3 python=3.8`
     Any new environment can be created by replacing "python3" with new environment name.  The names are arbitrary but name them such that you can recognise them later.
 
-5.	List all the environments available to you using the command. YOu should see your environment listed here.
+5.	List all the environments available to you using the command below. You should see your environment(s) listed in the output.
 
      `conda env list`
 		
