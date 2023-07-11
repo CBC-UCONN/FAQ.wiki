@@ -57,7 +57,7 @@ This will install the package from appropriate channel in appropriate environmen
 
 This is the only line you have to execute in an interactive session for a package to be added to the environment.
 
-##### This ends instructions to create a conda environment and installation of packages using conda.  Follow along for installation of R and R-packages.
+#### This ends instructions to create a conda environment and installation of packages using conda.  Follow along for installation of R and R-packages.
 
 
 ## Step2: Installation of R
