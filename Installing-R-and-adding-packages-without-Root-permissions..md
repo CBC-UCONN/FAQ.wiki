@@ -13,6 +13,7 @@ Many a time the installation of some packages requires root or administrator pri
 Lets get started
 
 ## Step1: Installation of [miniconda](https://docs.conda.io/en/latest/miniconda.html) and creating an environment
+#### Instruction to create Conda environment
 Start interactive session
 `srun –-pty -p general -q general –mem=5G bash`
 
@@ -33,15 +34,20 @@ Agree to license, location and for running `conda init`
 4.	Now we would like to create an environment which will have appropriate version of python and required python packages in it.  Let say we want to create an environment named python3 (any name can be given) with python-3.8. Execute the command
 
 `conda create -n python3 python=3.8`
+    Any new environment can be created by replacing "python3" with new environment name.  The names are arbitrary but name them such that you can recognise them later.
+
+5.	List all the environments available to you using the command. YOu should see your environment listed here.
+
+     `conda env list`
 		
-5.	Once environment is created you can install packages you require e.g `ipython`.  Google “ipython conda installation” and among different option suggested select one which is from anaconda website as shown below
+6.	Once environment is created you can install packages you require e.g `ipython`.  Google “ipython conda installation” and among different option suggested select one which is from anaconda website as shown below
 ![package search](https://github.com/CBC-UCONN/FAQ/blob/master/img/CondaEnvImg2.png)
  
  
-6.	Once on anaconda website find the channel (-c) and installation instructions as shown below
+7.	Once on anaconda website find the channel (-c) and installation instructions as shown below
  ![channel selection](https://github.com/CBC-UCONN/FAQ/blob/master/img/CondaEnvImg3.png)
 
-7.	Install the package with command and specifying the environment name.
+8.	Install the package with command and specifying the environment name.
 
 `conda install -n python3 -c anaconda ipython`
 
@@ -49,7 +55,10 @@ This will install the package from appropriate channel in appropriate environmen
 
 `conda install -n python3 -c <channel> <PackageName>`
 
-This is the only line you have to execute in an interactive session for a package to be added to the environment. 
+This is the only line you have to execute in an interactive session for a package to be added to the environment.
+
+##### This ends instructions to create a conda environment and installation of packages using conda.  Follow along for installation of R and R-packages.
+
 
 ## Step2: Installation of R
 
