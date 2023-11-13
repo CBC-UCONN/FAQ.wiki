@@ -35,6 +35,8 @@ Acknowledgment: Many thanks to Partik Mehta for sharing his insight into getting
 
 `cd` in `RStudioInstances` and create the script [`RStudioSever.sh`] below.
 
+NOTE: Copy and pasting the code from github can be tricky as it may carry over some unwanted special characters.  The script can be copied using the code `cp /core/globus/cgi/.shared/rstudio_server.sh /path/to/desired/location`
+
 ```
 #!/bin/sh
 #SBATCH --job-name=Rstudio_gpu          # name of script
