@@ -122,11 +122,11 @@ Copy `localhost:8889` from `jupyter_tunnel_info.txt`. Now open a browser on your
 
 Either copy the text string after `token=` and enter it in the box, or just copy one of the URLs and put it in your web browser. You should now be able to open a new or existing notebook and start working. 
 
-## Step 3: Ending your session. 
+## Step 4: Ending your session. 
 
-- STEP 1:  **Save** the python notebook. 
-- STEP 2: Close the notebook tab on the browser.
-- STEP 3: Close the ssh tunnel with the commands below (replace 8889 with your port number) 
+- Step 1:  **Save** the python notebook. 
+- Step 2: Close the notebook tab on the browser.
+- Step 3: Close the ssh tunnel with the commands below (replace 8889 with your port number) 
 
     ```bash
     lsof -i tcp:8889
@@ -136,7 +136,7 @@ Either copy the text string after `token=` and enter it in the box, or just copy
    
    `kill -9 <PID>`
 
-- STEP 4: Logon to Xanadu cluster and cancel the job with `scancel`
+- Step 4: Logon to Xanadu cluster and cancel the job with `scancel`
 
 -----
 Please be considerate and do not spin multiple sessions.
