@@ -85,7 +85,7 @@ Once the above variables are set `cd` to the directory you want to be the notebo
 
 ```
 cd /path/to/my/workdir
-sbatch ~/Xanadu_jupyNBook.sh CondaEnvironment
+sbatch ~/path/to/Xanadu_jupyNBook.sh CondaEnvironment
 ```
 While submitting the script change the `CondaEnvironment` to appropriate environment name.
 
