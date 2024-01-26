@@ -14,7 +14,7 @@ This tutorial will show you how to run Jupyter Notebook on the Xanadu cluster. T
 
 First, install Jupyter in your home directory on the cluster. We recommend you use conda (which you may need to install if you have not already). 
 
-This conda environment will need to contain all the python modules you want to use in your notebook. If you already have a python environment you're using, you can install Jupyter in that environment and use that. You can also use many other languages, including R, in a Jupyter Notebook. If you can't extrapolate from these directions how, please reach out for assistance. 
+This conda environment will need to contain all the python modules you want to use in your notebook. If you already have a python environment you're using, you can install Jupyter in that environment and use it instead of a new one. It's possible to use many other languages, including R, in a Jupyter Notebook. If you can't extrapolate from these directions and the Jupyter docs how, please reach out for assistance. 
 
 To create a new environment and install Jupyter:
 
