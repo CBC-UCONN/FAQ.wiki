@@ -29,7 +29,7 @@ conda install -c anaconda jupyter
 With Jupyter installed, we can start a batch job that will run the Jupyter Notebook server on a compute node. 
 
 #### Batch Script
-Create the following script and name it `Xanadu_jupyNBook.sh`. This script can be re-used, you won't need a new copy for each new Jupyter Notebook session. 
+Create the following script and name it `xanaduJupyterNotebook.sh`. This script can be re-used, you won't need a new copy for each new Jupyter Notebook session. 
 
 ```bash
 #!/bin/bash
@@ -40,7 +40,7 @@ Create the following script and name it `Xanadu_jupyNBook.sh`. This script can b
 #SBATCH -N 1
 #SBATCH -c 1 # processors
 #SBATCH --mem=20G # memory
-#SBATCH -t 1-00:00:00 # Run time. here for 1 day
+#SBATCH -t 0-12:00:00 # Run time. here for 12 hours
 #SBATCH -o %x_%j.out
 #SBATCH -e %x_%j.err
 
@@ -74,11 +74,11 @@ conda activate ${CondaEnvironment}  # loading conda environment containing jupyt
 jupyter-notebook --no-browser --port=${port} --ip=${node}
 ```
 
-**NOTE**
+#### NOTES ON RESOURCE USAGE
 
-- `#SBATCH -c 1` Donot increase the cpu requirement unless you will be running parallel process
-- `#SBATCH --mem=20G` Increase or decrease this value as per need, please donot oversubscribe. 
-- `#SBATCH -t 1-00:00:00` This will run the Jupyternote book for a day.  
+- **TIME LIMITS** `#SBATCH -t 0-12:00:00` This will run the Jupyternote book for a day. Please do not start Jupyter servers and leave them idle. Not setting a time limit will cause the server to run for the full 3 week job limit on the cluster. Running a server constantly that you pop in and use periodically over several weeks is *NOT* an appropriate use of this shared resource.  
+- Select appropriate CPU and memory as with any other batch job. Unless you are doing parallel computations in your notebook, 1-2 CPUs should be plenty. If you don't know how much memory your notebook will need, start with 10-20G and increase it in future sessions if it's not enough for your application. 
+
 
 Once the above variables are set `cd` to the directory where you have data and want to run notebook.  Then submit the script witha `sbatch` command.
 
