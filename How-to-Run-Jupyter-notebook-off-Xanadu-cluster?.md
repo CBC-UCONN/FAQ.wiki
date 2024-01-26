@@ -13,7 +13,9 @@ This tutorial will show you how to run Jupyter Notebook on the Xanadu cluster. T
 
 First, install Jupyter in your home directory on the cluster. We recommend you use conda (which you may need to install if you have not already). 
 
-Create a conda environment with all the Python packages/modules you would like to use.  In the same environment also, install `jupyter`
+This conda environment will need to contain all the python modules you want to use in your notebook. If you already have a python environment you're using, you can install Jupyter in that environment and use that. You can also use many other languages, including R, in a Jupyter Notebook. If you can't extrapolate from these directions how, please reach out for assistance. 
+
+To create a new environment and install Jupyter:
 
 ```bash
 # create a new environment named "jupyter"
@@ -27,19 +29,22 @@ conda install -c anaconda jupyter
 With Jupyter installed, we can start a batch job that will run the Jupyter Notebook server on a compute node. 
 
 #### Batch Script
-Create the script (`Xanadu_jupyNBook.sh`) with the instructions below in your home directory.  You will need this only one script for multiple sessions.  
+Create the following script and name it `Xanadu_jupyNBook.sh`. This script can be re-used, you won't need a new copy for each new Jupyter Notebook session. 
 
-```
+```bash
 #!/bin/bash
 #SBATCH -J jupyNBook
-#SBATCH -p general
-#SBATCH -q general
-#SBATCH -t 1-00:00:00 # Run for 1 day
-#SBATCH --mem=20G
-#SBATCH -c 1
-#SBATCH -o jupyternotebook.out
+#SBATCH --partition general
+#SBATCH --qos general
+#SBATCH -n 1
+#SBATCH -N 1
+#SBATCH -c 1 # processors
+#SBATCH --mem=20G # memory
+#SBATCH -t 1-00:00:00 # Run time. here for 1 day
+#SBATCH -o %x_%j.out
+#SBATCH -e %x_%j.err
 
-# get tunneling info
+# get info required to establish tunnel
 XDG_RUNTIME_DIR=""
 node=$(hostname -s)
 user=$(whoami)
@@ -47,7 +52,7 @@ cluster="xanadu-submit-int"
 port=$(shuf -i 2222-22222 -n 1)
 CondaEnvironment=${1}
 
-# print tunneling instructions jupyter-log
+# print tunneling instructions to jupyter_tunnel_info.txt
 
 echo -e "
 
@@ -59,11 +64,11 @@ ssh -N -f -L ${port}:${node}:${port} ${user}@${cluster}.cam.uchc.edu
 
 localhost:${port}  (prefix w/ https:// if using password)
 
-"
+" >jupyter_tunnel_info.txt
 
 # load modules or conda environments here
-source ~/.bashrc.   # this is specific to my environment
-conda activate ${CondaEnvironment}  # loading base environment
+source ~/.bashrc.   # when using a local conda install, this is required to add conda to your path
+conda activate ${CondaEnvironment}  # loading conda environment containing jupyter and relevant software
 
 # Run Jupyter
 jupyter-notebook --no-browser --port=${port} --ip=${node}
