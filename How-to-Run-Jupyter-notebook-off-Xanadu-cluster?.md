@@ -1,16 +1,30 @@
-#### How to run Jupyter Notebook using resources on the Xanadu cluster
+## Introduction
 
-- NOTE1 :  Use `xanadu-submit-int` to connect to the cluster.  The instructions won't work on `xanadu-submit-ext`.
-- NOTE2 :  Have your UCHC VPN connected. This is `pulsesecure` VPN, not `Cisco`.
+This tutorial will show you how to run Jupyter Notebook on the Xanadu cluster. There are three steps:
 
+1. Start the Jupyter Notebook server as a batch job. 
+2. Establish an SSH tunnel from your local machine to the cluster node hosting your Jupyter Notebook server. 
+3. Connect to the server using a web browser. 
 
-This tutorial will guide you on how to run JupyterNotebook on Xanadu cluster.  To do that first, we have to run jupyter notebook on cluster either in an interactive session or as a batch job.  Once the Jupiter notebook is running, we will use SSH tunneling to get the display on our local browser.
+**NOTE 1 :**  You must be connected via UCHC VPN. This is `pulsesecure` VPN, not `Cisco`.
+**NOTE 2 :**  You must use the "internal" submit node `xanadu-submit-int` to connect to the cluster.  The instructions won't work using the "external" submit node `xanadu-submit-ext`.
 
-Step1: Create a conda environment with all the Python packages/modules you would like to use.  In the same environment also, install `jupyter`
-```
+## Step 1
+
+First, install Jupyter in your home directory on the cluster. We recommend you use conda (which you may need to install if you have not already). 
+
+Create a conda environment with all the Python packages/modules you would like to use.  In the same environment also, install `jupyter`
+
+```bash
+# create a new environment named "jupyter"
+conda create -n jupyter
+# activate the environment
+conda activate jupyter
+# install jupyter in the environment
 conda install -c anaconda jupyter 
 ```
-Now you have to run jupyter notebook either in an interactive session or as a batch script
+
+With Jupyter installed, we can start a batch job that will run the Jupyter Notebook server on a compute node. 
 
 #### Batch Script
 Create the script (`Xanadu_jupyNBook.sh`) with the instructions below in your home directory.  You will need this only one script for multiple sessions.  
