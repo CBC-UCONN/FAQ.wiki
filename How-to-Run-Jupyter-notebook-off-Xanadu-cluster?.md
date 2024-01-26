@@ -1,4 +1,4 @@
-#### How to run JupyterNotebook using resources on the Xanadu cluster?
+#### How to run Jupyter Notebook using resources on the Xanadu cluster
 
 - NOTE1 :  Use `xanadu-submit-int` to connect to the cluster.  The instructions won't work on `xanadu-submit-ext`.
 - NOTE2 :  Have your UCHC VPN connected. This is `pulsesecure` VPN, not `Cisco`.
