@@ -78,7 +78,7 @@ jupyter-notebook --no-browser --port=${port} --ip=${node}
 
 #### NOTES ON RESOURCE USAGE
 
-- **TIME LIMITS** `#SBATCH -t 0-12:00:00` This will run the Jupyternote book for 12 hours. Please do not start Jupyter servers and leave them idle. Not setting a time limit will cause the server to run for the full 3 week job limit on the cluster. Running a server constantly that you pop in and use periodically over several days or weeks is *NOT* an appropriate use of this shared resource. Please contact us if you are feeling like this is the only way to accomplish what you need to do and we will figure something out. 
+- **TIME LIMITS** `#SBATCH -t 0-12:00:00` This will run the notebook server for 12 hours. Please do not start Jupyter servers and leave them idle. Not setting a time limit will cause the server to run for the full 3 week job limit on the cluster. Running a server constantly that you pop in and use periodically over several days or weeks is *NOT* an appropriate use of this shared resource. Please contact us if you are feeling like this is the only way to accomplish what you need to do and we will figure something out. 
 - **CPU AND MEMORY** Select appropriate CPU and memory as with any other batch job. Unless you are doing parallel computations in your notebook, 1-2 CPUs should be plenty. If you don't know how much memory your notebook will need, start with 10-20G and increase it in future sessions if it's not enough for your application. 
 
 
