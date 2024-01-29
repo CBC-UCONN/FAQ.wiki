@@ -82,7 +82,7 @@ jupyter-notebook --no-browser --port=${port} --ip=${node}
 - **CPU AND MEMORY** Select appropriate CPU and memory as with any other batch job. Unless you are doing parallel computations in your notebook, 1-2 CPUs should be plenty. If you don't know how much memory your notebook will need, start with 10-20G and increase it in future sessions if it's not enough for your application. 
 
 
-Once the above variables are set `cd` to the directory you want to be the notebook's working directory. Then submit the script with an `sbatch` command.
+Once you've prepared your conda environment and have the batch script ready, `cd` to the directory you want to be the notebook's working directory. Then submit the script with an `sbatch` command.
 
 ```
 cd /path/to/my/workdir
