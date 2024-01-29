@@ -8,6 +8,7 @@ This tutorial will show you how to run Jupyter Notebook on the Xanadu cluster. T
 4. Turn off the server when you are done using it. 
 
 **NOTE 1 :**  You must be connected via UCHC VPN. This is `pulsesecure` VPN, not `Cisco`.
+
 **NOTE 2 :**  You must use the "internal" submit node `xanadu-submit-int` to connect to the cluster.  The instructions won't work using the "external" submit node `xanadu-submit-ext`.
 
 ## Step 1: Start the Jupyter Notebook server. 
