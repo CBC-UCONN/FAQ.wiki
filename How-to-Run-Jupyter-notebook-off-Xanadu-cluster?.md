@@ -106,7 +106,7 @@ Use a Browser on your local machine to go to:
 localhost:8889  (prefix w/ https:// if using password)
 ```
 
-**NOTE: The port numbers are randomly generated, so it may not be 8889 as shown here.**
+**NOTE: The port numbers (in this case 8889) are randomly generated. Yours will be different.**
 
 Open a new terminal. **Do not connect it to the cluster**. Copy the line `ssh -N -f -L 8889:xanadu-06:8889 vsingh@xanadu-submit-int.cam.uchc.edu` and enter it in your new terminal window. Provide password if requested. 
 
