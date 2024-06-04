@@ -40,8 +40,8 @@ NOTE: Copy and pasting the code from github can be tricky as it may carry over s
 ```{bash}
 #!/bin/sh
 #SBATCH --job-name=Rstudio_gpu          # name of script
-#SBATCH -p gpu                          # specify Xanadu partition
-#SBATCH -p general                      # specify Xanadu partition
+#SBATCH -p general                         # specify Xanadu partition
+#SBATCH -q general                      # specify Xanadu partition
 #SBATCH -t 1-00:00:00                   # time limit: (D-HH:MM) 
 #SBATCH -c 1                            # number of cpus per tasks
 #SBATCH --constraint=simulations
