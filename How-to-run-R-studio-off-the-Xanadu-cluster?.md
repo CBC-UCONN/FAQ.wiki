@@ -74,7 +74,7 @@ cat > ${workdir_user_gpu}/rsession.sh <<END
 export OMP_NUM_THREADS=${SLURM_JOB_CPUS_PER_NODE}
 export R_LIBS_USER=${Path2RStudioInstances}/Library.Packages
 exec rsession "\${@}"
-END      
+END
                      
 chmod +x ${workdir_user_gpu}/rsession.sh
 
