@@ -1,3 +1,5 @@
+** This wiki is extremely outdated. Please do not rely on the links within to access UCHC HPC resources. Instead, please visit our [new documentation](https://cbc-uconn.github.io/hpc-docs/index.html) for up-to-date guidance.**
+
 Welcome to the FAQ wiki!    
 
 1. [I can not log into the Xanadu cluster, host key has changed.](https://github.com/CBC-UCONN/FAQ/wiki/Host-key-verification-failed)   
